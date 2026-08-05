@@ -1,0 +1,6 @@
+{
+  "name": "GMS AI Creator OS",
+  "description": "Enterprise SaaS platform for AI Content Creation, Semantic Director, Auto Course Building, and Multi-Format Repurposing",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
